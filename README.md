@@ -6,7 +6,7 @@ Users can upload an image of food, and the model will predict its category along
 
 ## 🚀 Live Demo
 
-[View Demo](YOUR_NETLIFY_URL_HERE)
+[View Demo](food-image-classifier.netlify.app)
 
 ## ✨ Features
 
